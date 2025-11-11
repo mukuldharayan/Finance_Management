@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/krishpatel/Expense-Management-System/FinanceManagementApp/backend/FinanceManagement/wwwroot/receipts/Screenshot 2025-11-06 at 3.25.47\u202FPM.png",
+      "PackagePath": "staticwebassets/receipts/Screenshot 2025-11-06 at 3.25.47\u202FPM.png"
+    },
+    {
+      "Id": "/Users/krishpatel/Expense-Management-System/FinanceManagementApp/backend/FinanceManagement/wwwroot/receipts/Screenshot 2025-11-06 at 3.26.50\u202FPM.png",
+      "PackagePath": "staticwebassets/receipts/Screenshot 2025-11-06 at 3.26.50\u202FPM.png"
+    },
+    {
+      "Id": "/Users/krishpatel/Expense-Management-System/FinanceManagementApp/backend/FinanceManagement/wwwroot/receipts/pic_1.webp",
+      "PackagePath": "staticwebassets/receipts/pic_1.webp"
+    },
+    {
+      "Id": "/Users/krishpatel/Expense-Management-System/FinanceManagementApp/backend/FinanceManagement/wwwroot/receipts/pic_2.jpeg",
+      "PackagePath": "staticwebassets/receipts/pic_2.jpeg"
+    },
+    {
+      "Id": "/Users/krishpatel/Expense-Management-System/FinanceManagementApp/backend/FinanceManagement/wwwroot/receipts/taxi-receipt.png",
+      "PackagePath": "staticwebassets/receipts/taxi-receipt.png"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.FinanceManagement.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.FinanceManagement.props",
+      "PackagePath": "build\\FinanceManagement.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.FinanceManagement.props",
+      "PackagePath": "buildMultiTargeting\\FinanceManagement.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.FinanceManagement.props",
+      "PackagePath": "buildTransitive\\FinanceManagement.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
